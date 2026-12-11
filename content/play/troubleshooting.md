@@ -2,8 +2,8 @@
 title: "Troubleshooting"
 description: "The modern equivalent of the old glide2x.dll FAQ entry."
 weight: 60
-updated: "2026-08-13"
-verified: "2026-08-13"
+updated: "2026-12-11"
+verified: "2026-12-11"
 ---
 
 In 2000 the front page of hexenworld.com answered one question above all others:
@@ -11,22 +11,58 @@ In 2000 the front page of hexenworld.com answered one question above all others:
 > **Q:** I get a message "A required file glide2x.dll was not found"
 > **A:** This is only required if you have a 3Dfx video card…
 
-Here is the 2026 list.
+Here is the 2026 list. The messages quoted are Hexenwail's; other engines word theirs
+differently.
+
+## "Unable to find a proper Hexen II installation"
+
+The engine did not find the game data. It wants a `data1` folder containing `pak0.pak`
+(and `pak1.pak` for the full game), and the message names the folder it looked in.
+
+- **You own the game** (Steam, GOG or the CD): copy that installation's `data1` folder to
+  the place the message names. See [Get the game](/play/get-the-game/).
+- **You do not**: Raven's free three-level 1997 demo works. Hexenwail ships a helper beside
+  the executable that downloads and verifies it: `get_demo.cmd` on Windows (double-click
+  it), `./get_demo.sh` on Linux.
 
 ## No music
 
-See [audio setup](/play/configuration/). You need a soundfont. Lorem ipsum dolor sit amet.
+See [audio setup](/play/configuration/#audio-read-this-first). Hexenwail plays the music
+out of the box on every platform, so check **Options → Sound** first: *Music Type* MIDI,
+*Music Volume* above zero.
 
-## Black screen on launch
+## It will not start: "Couldn't create gl context" or "Required GL 4.3 shader functions not found"
 
-Consectetur adipiscing elit, sed do eiusmod tempor. Usually a fullscreen mode the display
-does not accept — start with `-window`.
+Hexenwail needs OpenGL 4.3. Any graphics hardware from the last decade has it, but some
+virtual machines, remote desktops and very old laptops do not. Update the graphics driver
+first. If the hardware really cannot do it, play [in the browser](/play/engines/), which
+needs only WebGL2, or use an engine with an older OpenGL renderer, such as uHexen2.
 
-## Mouse feels wrong
+## Black screen, or the wrong monitor mode
 
-Ut enim ad minim veniam. Disable acceleration at the OS level, not just in-game.
+A fullscreen mode the display does not accept. Start in a window and pick a mode from
+**Options → Display** once the game is running:
 
-## Crash on a specific map
+```sh
+hexenwail -window
+```
 
-Duis aute irure dolor in reprehenderit. Report it with the map name and the engine version
-on the [Discord](/community/) or the engine's bug tracker.
+or, in the console, `vid_fullscreen 0`.
+
+## The mouse feels wrong
+
+Hexenwail reads the mouse raw (`m_rawinput 1`), so pointer acceleration from the operating
+system does not apply. It does smooth the mouse by default; turn that off with
+`m_filter 0`. If it does not look up and down at all, turn on **Options → Game → Mouse
+Look** (`freelook 1`). See [Mouse](/play/configuration/#mouse).
+
+## A crash, or something that looks wrong
+
+Report it on the engine's bug tracker or the [Discord](/community/), with:
+
+- the engine and its version: type `version` in the console;
+- the map: its name is shown when it loads;
+- what you did just before it happened.
+
+`condump` writes everything currently in the console to a text file in your user
+directory, which is the most useful thing to attach.
