@@ -39,7 +39,10 @@ Pick one:
   or keep the game data in `~/.hexen2/data1/`. `--get-demo` fetches the free demo.
 - **Flatpak**: the `.flatpak` bundle from the releases page,
   `flatpak install hexenwail-<version>.flatpak`.
-- **Zip**: `hexenwail-<version>-linux-x86_64.zip`, extracted into your Hexen II folder.
+- **Zip**: `hexenwail-<version>-linux-x86_64.zip`, extracted into your Hexen II folder. The
+  engine is `linux-x86_64/bin/hexenwail`; start it from the Hexen II folder,
+  `./linux-x86_64/bin/hexenwail`, because it reads game data from the folder it is started
+  in, not the one it sits in (or pass `-basedir <folder>`).
 
 All three need an OpenGL 4.3 driver and the usual desktop libraries (X11 or Wayland, audio).
 
@@ -53,8 +56,8 @@ untested here.
 ## Where the files go
 
 ```
-Hexen II/
-├── hexenwail            ← the engine (hexenwail.exe on Windows)
+Hexen II/                ← start the engine from here
+├── hexenwail.exe        ← Windows; on Linux, linux-x86_64/bin/hexenwail
 ├── data1/
 │   ├── pak0.pak
 │   └── pak1.pak
