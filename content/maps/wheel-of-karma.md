@@ -1,23 +1,19 @@
 ---
 title: "Wheel Of Karma: A Tulku Odyssey"
-description: "Inky's episodic project — new civilizations, new gameplay flavours, and an RPG layer."
+description: "Inky's Tulku-themed sequel to Portal of Praevus: story, puzzles and an RPG layer. Part 1 has six maps."
 authors: ["Inky"]
 released: "2025-11-30"
-version: "Episode I"
+version: "Part 1 (6 maps)"
 releaseType: "Episode + mod"
-engine: "uHexen2 / Hexenwail"
+engine: "Ships with uHexen2"
 vanilla: false
-needsPraevus: false
+needsPraevus: true
 modes: ["Single-player"]
 classes: ["Paladin", "Crusader", "Necromancer", "Assassin"]
 tags: ["karmaverse", "episode", "hexenc", "rpg"]
-screenshots:
-  - {file: "wok-01.jpg", caption: "Placeholder — screenshots pending author permission."}
 download:
-  filename: "wok-ep1.zip"
-  primary: "http://earthday.free.fr/Inkys-Hexen-II-Mapping-Corner/Wheel-Of-Karma.html"
-  size: "—"
-  sha256: "dddd0000000000000000000000000000000000000000000000000000000000dd"
+  filename: "ModDB page"
+  primary: "https://www.moddb.com/mods/wheel-of-karma-a-tulku-odyssey"
   mirrors:
     - {label: "Author's page (canonical)", url: "http://earthday.free.fr/Inkys-Hexen-II-Mapping-Corner/Wheel-Of-Karma.html"}
 sources:
@@ -26,8 +22,11 @@ sources:
   - {label: "Karmaverse (author)", url: "http://earthday.free.fr/Inkys-Hexen-II-Mapping-Corner/Wheel-Of-Karma-Karmaverse.html"}
 ---
 
-Ships with an RPG layer over vanilla progression and a set of custom client effects that
-Inky documents separately. Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+A Tulku-themed campaign that continues the story of Portal of Praevus, which it needs:
+the mod starts through PoP and replaces its opening. Inky has worked on it since early
+2019. Part 1 is one episode of six maps, of 20 to 30 planned, and the release ships its
+own uHexen2 build with new textures, sounds, music and progs. The RPG elements and their
+settings are documented on the author's site.
 
 The "Karmaverse" is an explicit invitation: an extended setting other mappers are welcome
 to build in, with new civilizations, architectures and ambiences beyond vanilla Thyrion.
