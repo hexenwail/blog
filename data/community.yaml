@@ -18,12 +18,12 @@ places:
     url: "https://www.quaddicted.com/forum/"
     verified: "2026-08-13"
     stale: false
-  - name: "r/heretic_hexen"
+  - name: "r/HeXen"
     desc: >
-      Low traffic, occasional finds.
-    url: "https://reddit.com/r/heretic_hexen"
-    verified: "2026-05-02"
-    stale: true
+      Reddit community for the Hexen games.
+    url: "https://www.reddit.com/r/HeXen/"
+    verified: "2026-12-12"
+    stale: false
 
 projects:
   - name: Hexenwail
