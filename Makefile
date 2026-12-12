@@ -5,13 +5,14 @@ PUBLIC  ?= public
 # Where copyparty serves this from: /tank/josh/public -> /shared
 COPYPARTY_DIR ?= /tank2/tank/josh/public/hexen2-community-site
 
-.PHONY: help serve build portable check deploy deploy-dry publish-local clean
+.PHONY: help serve build portable check validate deploy deploy-dry publish-local clean
 
 help:
 	@echo "make serve      hugo dev server on :$(PORT)"
 	@echo "make build      canonical build (absolute URLs, real domain)"
 	@echo "make portable   subdirectory-safe build (relative URLs)"
-	@echo "make check      build + link/consistency checks"
+	@echo "make check      build + link/consistency/feed checks"
+	@echo "make validate   build + HTML5 validation (needs vnu)"
 	@echo "make deploy     (on the server) pull from GitHub, build, check, publish"
 	@echo "make deploy-dry (on the server) show what deploy would change"
 	@echo "make publish-local  publish THIS working tree — bypasses GitHub, emergencies only"
@@ -32,6 +33,14 @@ portable:
 
 check: build
 	python3 scripts/check-links.py --public $(PUBLIC)
+	python3 scripts/check-feeds.py --public $(PUBLIC)
+	python3 scripts/test_check_feeds.py
+
+# HTML5 validation of every built page with the Nu validator (validator.w3.org's
+# engine).  Needs `vnu` on PATH: nixpkgs#validator-nu, or the vnu-jar npm package
+# as CI uses it.  Separate from check because it needs Java.
+validate: build
+	vnu --skip-non-html --errors-only $(PUBLIC)
 
 # Publishing pulls from GitHub rather than from whatever happens to be in this
 # working tree — GitHub is the source of truth, and contributors reach the file

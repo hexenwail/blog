@@ -45,6 +45,20 @@ jobs:
       - name: Link and consistency check
         run: python3 scripts/check-links.py --public public --max-age 180
 
+      # RSS, Atom and sitemap: well-formed, required elements, date formats,
+      # unique ids.  Standard library only.
+      - name: Feed and sitemap check
+        run: |
+          python3 scripts/test_check_feeds.py
+          python3 scripts/check-feeds.py --public public
+
+      # Every page through the Nu HTML validator.  Pinned npm release; the
+      # runner image already has Java and Node.
+      - name: HTML validation
+        run: |
+          npm install --no-save --silent vnu-jar@26.11.20
+          java -jar node_modules/vnu-jar/build/dist/vnu.jar --skip-non-html --errors-only public
+
       - name: Portable build still works from a subdirectory
         run: |
           HUGO_RELATIVEURLS=true hugo --gc --cleanDestinationDir
