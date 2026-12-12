@@ -49,13 +49,17 @@
         <h3 class="sec-head">Download</h3>
         {{ with .Params.download }}
           <p class="dl">
-            <a class="btn btn-small" href="{{ .primary }}">{{ .filename }}</a>
-            <span class="muted small">{{ .size }}</span>
+            <a class="btn btn-small" href="{{ .primary }}">{{ .filename | default "Download" }}</a>
+            {{ with .size }}<span class="muted small">{{ . }}</span>{{ end }}
           </p>
-          <p class="muted small mono break">sha256:{{ .sha256 }}</p>
+          {{ with .sha256 }}<p class="muted small mono break">sha256:{{ . }}</p>{{ else }}<p class="muted small">No checksum recorded yet.</p>{{ end }}
+          {{ with .mirrors }}
           <ul class="bare tight small">
-            {{ range .mirrors }}<li><a href="{{ .url }}">{{ .label }}</a></li>{{ end }}
+            {{ range . }}<li><a href="{{ .url }}">{{ .label }}</a></li>{{ end }}
           </ul>
+          {{ end }}
+        {{ else }}
+          <p class="small">No download is known. If you have a copy, please <a href="{{ "contribute/" | relURL }}">tell us</a>.</p>
         {{ end }}
 
         {{ with .Params.tags }}

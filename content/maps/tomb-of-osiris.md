@@ -1,30 +1,25 @@
 ---
 title: "The Tomb of Osiris"
-description: "A three-map Egyptian hub built around one escalating puzzle mechanic."
+description: "Garyou's first Hexen II map: an underground Egyptian tomb of traps, mechanisms, puzzles and secrets."
 authors: ["Garyou"]
-released: "2026-06-14"
-version: "1.0"
-releaseType: "Hub (3 maps)"
-engine: "Any (vanilla-compatible)"
+released: "2022-09-10"
+releaseType: "Single map"
+engine: "Not stated in the announcement"
 vanilla: true
-needsPraevus: false
+needsPraevus: true
 modes: ["Single-player"]
 classes: []
-tags: ["egyptian", "hub", "puzzle", "debut"]
-screenshots:
-  - {file: "osiris-01.jpg", caption: "Entrance hall."}
-  - {file: "osiris-02.jpg", caption: "The scale puzzle, second map."}
+tags: ["egyptian", "debut"]
 download:
-  filename: "osiris-1.0.zip"
-  primary: "https://archive.org/details/EXAMPLE"
-  size: "22.8 MB"
-  sha256: "bbbb0000000000000000000000000000000000000000000000000000000000bb"
-  mirrors:
-    - {label: "Internet Archive", url: "https://archive.org/details/EXAMPLE"}
-readme: |
-  My first Hexen II map set. Consectetur adipiscing elit, sed do eiusmod tempor.
-  Requires nothing but the retail game.
+  filename: "ModDB page"
+  primary: "https://www.moddb.com/mods/the-tomb-of-osiris"
+sources:
+  - {label: "hexenworld.org announcement, 2022-09-10 (Wayback)", url: "https://web.archive.org/web/20221002160256/https://hexenworld.org/the-tomb-of-osiris/"}
 ---
 
-At vero eos et accusamus et iusto odio dignissimos. The hub routing here is a clean worked
-example of Hexen II's puzzle-piece system — see [Hubs and puzzle pieces](/modding/hubs-and-puzzle-pieces/).
+Garyou's first Hexen II map, announced on hexenworld.org on 10 September 2022 as having
+"exploration, gripping fights, vicious traps, tricky mechanisms, puzzles and secrets", set
+in an underground Egyptian tomb. It requires Portal of Praevus.
+
+The download is on ModDB. No checksum is listed here because nobody has yet taken one
+from the file; the date above is the announcement's, not necessarily the release's.

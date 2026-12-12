@@ -1,42 +1,24 @@
 ---
 title: "Privateer's Hold"
-description: "A large castle-interior debut with a portcullis chain and a mean cistern ambush."
+description: "IronFox's first map: a very large Hexen II remake of the Daggerfall dungeon of that name. The only known download is gone."
 authors: ["IronFox"]
-released: "2026-07-22"
-version: "1.1"
+released: "2023-12-05"
 releaseType: "Single map"
-engine: "Any (vanilla-compatible)"
+engine: "Not stated in the announcement"
 vanilla: true
 needsPraevus: false
 modes: ["Single-player"]
 classes: []
-tags: ["castle", "puzzle", "debut"]
-screenshots:
-  - {file: "privhold-01.jpg", caption: "The outer bailey at dusk."}
-  - {file: "privhold-02.jpg", caption: "Cistern, immediately before the ambush."}
-  - {file: "privhold-03.jpg", caption: "Portcullis mechanism room."}
-download:
-  filename: "privhold-1.1.zip"
-  primary: "https://archive.org/details/EXAMPLE"
-  size: "14.2 MB"
-  sha256: "aaaa0000000000000000000000000000000000000000000000000000000000aa"
-  mirrors:
-    - {label: "Internet Archive", url: "https://archive.org/details/EXAMPLE"}
-    - {label: "ModDB", url: "https://moddb.com/EXAMPLE"}
+tags: ["daggerfall", "debut"]
 sources:
-  - {label: "Wayback: hexenworld.org post", url: "https://web.archive.org/web/*/hexenworld.org/*"}
-readme: |
-  Lorem ipsum dolor sit amet, consectetur adipiscing elit. Thanks to everyone on the
-  Discord who playtested. Extract to your Hexen II folder and run with `-game privhold`.
-
-  Known issue: the cistern ambush can be skipped by rocket-jumping the north ledge.
-  I know. Consider it a speedrun route.
+  - {label: "hexenworld.org announcement, 2023-12-05 (Wayback)", url: "https://web.archive.org/web/20240105195902/https://hexenworld.org/privateers-hold/"}
 ---
 
-Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea
-commodo consequat. A genuinely large first release — closer in scope to a small episode
-than to a debut map.
+IronFox's first map, announced on hexenworld.org on 5 December 2023: a remake of the
+Daggerfall dungeon of the same name, about 4800×4800 units. The announcement noted that
+the layout follows its source, with long corridors and doors and little verticality.
 
-Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat
-nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia
-deserunt mollit anim id est laborum.
+**No download is known.** The map was hosted on hexenworld.org itself
+(`wp-content/uploads/2023/12/PrivateersHold.zip`), which went offline in 2025, and the
+Wayback Machine never captured the file. If you have a copy, please
+[tell us](/contribute/).
