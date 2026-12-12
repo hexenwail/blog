@@ -42,10 +42,8 @@ uglyURLs = false
   tag = "tags"
   author = "authors"
 
-# While the site stands in for the old Hammer of Thyrion home page, the menu
-# mirrors that site's nav. The play/maps/modding/reference/community/archive
-# sections still build and are still reachable by URL — they are just out of the
-# menu until their content is real.
+# The sections' content is real now (blog PRs #1 to #14), so they are in the
+# menu again beside the old Hammer of Thyrion home page's entries.
 [menus]
   [[menus.main]]
     name = "News"
@@ -60,6 +58,22 @@ uglyURLs = false
     pageRef = "/features"
     weight = 30
   [[menus.main]]
+    name = "Play"
+    pageRef = "/play"
+    weight = 12
+  [[menus.main]]
+    name = "Maps"
+    pageRef = "/maps"
+    weight = 14
+  [[menus.main]]
+    name = "Modding"
+    pageRef = "/modding"
+    weight = 16
+  [[menus.main]]
+    name = "Reference"
+    pageRef = "/reference"
+    weight = 18
+  [[menus.main]]
     name = "Downloads"
     pageRef = "/download"
     weight = 40
@@ -67,6 +81,14 @@ uglyURLs = false
     name = "Links"
     pageRef = "/links"
     weight = 50
+  [[menus.main]]
+    name = "Community"
+    pageRef = "/community"
+    weight = 52
+  [[menus.main]]
+    name = "Archive"
+    pageRef = "/archive"
+    weight = 54
   [[menus.main]]
     name = "Search"
     pageRef = "/search"
