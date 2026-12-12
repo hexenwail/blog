@@ -24,7 +24,7 @@ rules:
 ## Dead-link handling
 
 Where we have no equivalent page for an old URL, the redirect points at the Wayback capture
-rather than returning a 404. Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+rather than returning a 404.
 
 ## Permission log
 
@@ -32,4 +32,3 @@ rather than returning a 404. Lorem ipsum dolor sit amet, consectetur adipiscing 
 |---|---|---|---|
 | Mapping tips &amp; tricks | Inky | Request sent | 2026-08-13 |
 | Brian Raffel interview | Inky | Request sent | 2026-08-13 |
-| Bsp2mph2 | unknown | Author unreachable — mirrored | 2026-08-13 |
