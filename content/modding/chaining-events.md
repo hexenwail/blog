@@ -2,47 +2,56 @@
 title: "Chaining events, part 1"
 description: "Building multi-step sequences out of buttons, triggers and angle checks — no HexenC required."
 weight: 50
-updated: "2026-08-13"
-verified: "2026-08-13"
-verifiedAgainst: "Hexenwail 0.7.9-beta.r9"
+updated: "2026-12-11"
+verified: "2026-12-11"
+verifiedAgainst: "the Hexen II game code in Hexenwail (buttons.hc, misc.hc), source only (no test map)"
 authors: ["Editor"]
 entities: ["func_button", "func_angletrigger", "func_pressure", "trigger_once", "func_rotating", "func_train_mp"]
 tags: ["no-coding", "logic"]
 ---
 
-At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis. Hexen II gives
-you enough brush-entity logic to build real sequences without touching HexenC.
+Hexen II gives you enough brush-entity logic to build real sequences without touching HexenC.
 
 ## The primitives
 
 | Entity | Fires when |
 |---|---|
-| `func_button` | pressed or shot |
-| `func_pressure` | weight rests on it |
-| `func_angletrigger` | a rotating entity passes an angle |
+| `func_button` | touched, or shot if it has `health` (`FIREONLY`: only shot) |
+| `func_pressure` | the things on it weigh at least its `mass` (a player is about 60–80) |
+| `func_angletrigger` | its own turn ends at the angle in `mangle` |
 | `trigger_once` | the player enters the volume, once |
+
+`func_angletrigger` is the part Quake mappers have not met. It is a brush that turns
+`cnt` degrees each time it is triggered, about the vertical axis unless `X_AXIS` or
+`Y_AXIS` is set, and fires its own targets when a turn ends at `mangle`, an angle relative
+to the world. It fires them again when it next turns away from that angle.
 
 ## A three-step chain
 
-Nam libero tempore, cum soluta nobis est eligendi optio cumque nihil impedit:
+A button turns a statue a quarter turn each press. Two quarter turns from its start it
+faces the way the puzzle wants, and the portcullis opens:
 
 ```ini
 {
 "classname" "func_button"
-"target" "step_2"
-"wait" "-1"
-}
-{
-"classname" "func_rotating"
-"targetname" "step_2"
-"speed" "45"
+"target" "statue"
 }
 {
 "classname" "func_angletrigger"
-"angle" "180"
+"targetname" "statue"
+"cnt" "90"
+"mangle" "0 180 0"
 "target" "portcullis_raise"
+}
+{
+"classname" "func_door"
+"targetname" "portcullis_raise"
+"angle" "-1"
+"wait" "-1"
 }
 ```
 
-Itaque earum rerum hic tenetur a sapiente delectus. Part 2 covers the cases where this
+The statue needs an origin brush, like a [rotating door](/modding/rotating-doors/). Turn it
+past the angle and the portcullis is used again; give the door `"wait" "-1"` and a second
+use does nothing, or leave the default wait and it closes. Part 2 covers the cases where this
 stops being enough and you do have to recompile `progs.dat`.
