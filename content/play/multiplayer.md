@@ -50,10 +50,13 @@ on. [FTEQW](https://www.fteqw.org/) also plays HexenWorld.
 ## Dedicated servers
 
 For a server that runs without anyone playing on it, Hexenwail provides `h2ded` (Hexen II)
-and `hwsv` (HexenWorld). Both need the retail `data1`; `hwsv` also needs `hw/pak4.pak`. They
+and `hwsv` (HexenWorld). Both need the retail `data1`; `hwsv` also needs `hw/pak4.pak` and
+HexenWorld's game code, `hw/hwprogs.dat`, which is not inside `pak4.pak` and not in the
+download above. Build the server with its game code included and it needs nothing more. They
 are built from the [source repository](https://github.com/hexenwail/hexenwail) with Nix
-(`nix build .#h2ded`, `nix build .#hwsv`; `.#h2ded-win64` builds `h2ded` for Windows), and
-are not in the release downloads.
+(`nix build .#h2ded-bundled`, `nix build .#hwsv-bundled`; `.#h2ded-win64` builds `h2ded`
+for Windows), and are not in the release downloads. Joining a HexenWorld server needs only
+`pak4.pak`: the game code runs on the server.
 
 ## Finding a game
 
