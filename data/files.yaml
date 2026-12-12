@@ -145,24 +145,6 @@ entries:
     mirrors:
       - {label: "SourceForge release folder", url: "https://sourceforge.net/projects/quark/files/QuArK/QuArK%206.6.0%20Beta%208/"}
 
-  - id: bsp2mph2
-    category: tools
-    name: Bsp2mph2
-    version: "1.0"
-    author: unknown
-    date: "2003-01-01"
-    size: "112 KB"
-    license: unknown
-    essential: false
-    desc: >
-      BSP decompiler. The output is leaky and every face becomes a brush, but it makes Raven's
-      shipped maps explorable in TrenchBroom, which is worth a great deal. Author's page is
-      long dead — preserved here under the archive policy.
-    sha256: "7777777777777777777777777777777777777777777777777777777777777777"
-    primary: "https://archive.org/details/EXAMPLE"
-    mirrors:
-      - {label: "Internet Archive", url: "https://archive.org/details/EXAMPLE"}
-      - {label: "Wayback capture of the author's page", url: "https://web.archive.org/web/*/EXAMPLE"}
 
   - id: siege
     category: mods
