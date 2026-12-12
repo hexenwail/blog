@@ -23,7 +23,7 @@ uglyURLs = false
   tagline = "The Serpent Riders are dead. The community is not."
   # Rendered in the footer so link-rot sweeps have a visible deadline.
   linksVerified = "2026-08-13"
-  discord = "https://discord.gg/EXAMPLE"
+  discord = "https://discord.gg/nC848XavDQ"
   repo = "https://github.com/hexenwail/blog"
 
 [markup.goldmark.renderer]

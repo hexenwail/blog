@@ -54,6 +54,9 @@
   <aside class="callout">
     <p>Hand-maintained and honest about it. A live query would need JavaScript and a proxy; this list works with both switched off.</p>
   </aside>
+  {{ if not $c.servers }}
+  <p>No servers are listed yet. Ask on the Discord where people are playing, and add a server here once you have connected to it.</p>
+  {{ else }}
   <div class="db-table-wrap">
     <table class="db-table">
       <thead><tr><th>Name</th><th>Address</th><th>Game</th><th>Region</th><th>Last seen up</th></tr></thead>
@@ -70,5 +73,6 @@
       </tbody>
     </table>
   </div>
+  {{ end }}
 </div>
 {{ end }}
