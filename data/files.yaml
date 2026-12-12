@@ -22,39 +22,39 @@ entries:
   - id: hexenwail
     category: engines
     name: Hexenwail
-    version: "0.7.9-beta.r9"
+    version: "0.8.0-beta.r35"
     author: bobberb
-    date: "2026-06-02"
-    size: "6.1 MB"
+    date: "2026-11-22"
+    size: "9.3 MB"
     license: GPL-2.0
     essential: true
     desc: >
-      Modern GL 4.3 fork of uHexen2, tracking Ironwail's rendering work. Lorem ipsum dolor
-      sit amet — shader pipeline, render scale, FPS cap, WebAssembly build.
-    sha256: "0000000000000000000000000000000000000000000000000000000000000000"
-    primary: "https://github.com/EXAMPLE/hexenwail/releases/latest"
+      A GL 4.3 / SDL3 modernization of uHexen2 for current PCs and the Steam Deck: render
+      scale, display presets, gamepads, and a browser build. Checksum is for the Windows
+      64-bit zip; the Linux zip, AppImage and Flatpak are on the release page, each listed
+      in its SHA256SUMS.
+    sha256: "5bf2f315293aa46bbdc5ef505f544141cf47b21807ff878b5a92385faaca781a"
+    primary: "https://github.com/hexenwail/hexenwail/releases/download/0.8.0-beta.r35/hexenwail-0.8.0-beta.r35-windows-x86_64.zip"
     mirrors:
-      - {label: "GitHub releases", url: "https://github.com/EXAMPLE/hexenwail/releases"}
-      - {label: "Internet Archive mirror", url: "https://archive.org/details/EXAMPLE"}
-
+      - {label: "GitHub release page", url: "https://github.com/hexenwail/hexenwail/releases/tag/0.8.0-beta.r35"}
   - id: uhexen2
     category: engines
     name: "uHexen2 (Hammer of Thyrion)"
     version: "1.5.9"
     author: "O. Sezer et al."
-    date: "2021-11-14"
-    size: "4.4 MB"
+    date: "2018-06-06"
+    size: "5.1 MB"
     license: GPL-2.0
     essential: true
     desc: >
-      The long-running reference port. Conservative, extremely portable, the base every
-      other fork descends from. Consectetur adipiscing elit.
-    sha256: "1111111111111111111111111111111111111111111111111111111111111111"
-    primary: "https://sourceforge.net/projects/uhexen2/"
+      The long-running reference port: conservative, extremely portable, the base every
+      other fork descends from. 1.5.9 is its last release. Checksum is for the Windows
+      64-bit zip; builds for Win32, Linux, macOS and the Amiga family are in the same
+      release folder.
+    sha256: "938d5e4bc394bd91aafa2e81cea78630bcefd0f00211d59238cf06cbc6c62c2a"
+    primary: "https://downloads.sourceforge.net/project/uhexen2/Hammer%20of%20Thyrion/1.5.9/Win64/hexen2-1.5.9-win64.zip"
     mirrors:
-      - {label: "SourceForge", url: "https://sourceforge.net/projects/uhexen2/"}
-      - {label: "Internet Archive mirror", url: "https://archive.org/details/EXAMPLE"}
-
+      - {label: "SourceForge release folder", url: "https://sourceforge.net/projects/uhexen2/files/Hammer%20of%20Thyrion/1.5.9/"}
   - id: fteqw
     category: engines
     name: FTEQW
@@ -75,37 +75,38 @@ entries:
   - id: trenchbroom
     category: tools
     name: TrenchBroom
-    version: "2026.1"
+    version: "2026.2"
     author: kduske et al.
-    date: "2026-02-11"
-    size: "48 MB"
+    date: "2026-08-21"
+    size: "54.8 MB"
     license: GPL-3.0
     essential: true
     desc: >
       The map editor. Full 3D, forgiving, actively developed, and what almost everyone in
       the community now uses. Needs a Hexen II game config — see the setup tutorial.
-    sha256: "3333333333333333333333333333333333333333333333333333333333333333"
-    primary: "https://trenchbroom.github.io/"
+      Checksum is for the Windows 64-bit zip; Linux and macOS builds are on the release page.
+    sha256: "dd2c5491851275a805110ce465eee3deb45be98e80b00e7b21bb6d250de57fe6"
+    primary: "https://github.com/TrenchBroom/TrenchBroom/releases/download/v2026.2/TrenchBroom-Win64-AMD64-v2026.2-Release.zip"
     mirrors:
-      - {label: "GitHub releases", url: "https://github.com/TrenchBroom/TrenchBroom/releases"}
-
+      - {label: "GitHub release page", url: "https://github.com/TrenchBroom/TrenchBroom/releases/tag/v2026.2"}
+      - {label: "Project site", url: "https://trenchbroom.github.io/"}
   - id: ericw-tools
     category: tools
     name: ericw-tools
-    version: "2.0.0-alpha9"
+    version: "2.0.0-alpha11"
     author: Eric Wasylishen et al.
-    date: "2026-01-20"
-    size: "9.2 MB"
+    date: "2026-06-05"
+    size: "27.5 MB"
     license: GPL-2.0
     essential: true
     desc: >
-      qbsp, vis and light. The compiler chain TrenchBroom drives. Handles defullbrighting
-      and coloured light. Duis aute irure dolor.
-    sha256: "4444444444444444444444444444444444444444444444444444444444444444"
-    primary: "https://github.com/ericwa/ericw-tools/releases"
+      qbsp, vis and light: the compiler chain TrenchBroom drives. The 2.0 series is
+      published as alpha pre-releases; the last stable release is 0.18.1 (2018). Checksum is
+      for the Windows 64-bit zip; Linux and macOS builds are on the release page.
+    sha256: "4e5ea11be2194a1c4acac6d6da9d5b5b9f65324fda2d67efa0731d1fd8e0745f"
+    primary: "https://github.com/ericwa/ericw-tools/releases/download/2.0.0-alpha11/ericw-tools-2.0.0-alpha11-win64.zip"
     mirrors:
-      - {label: "GitHub releases", url: "https://github.com/ericwa/ericw-tools/releases"}
-
+      - {label: "GitHub release page", url: "https://github.com/ericwa/ericw-tools/releases/tag/2.0.0-alpha11"}
   - id: mapsearch
     category: tools
     name: MapSearch
