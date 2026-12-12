@@ -14,7 +14,7 @@ itself (`stats.hc` and `weapons.hc` in the HexenC source).
 
 You do not start with fixed stats. When you create a character the game rolls each one
 inside a range that belongs to your class, so two Paladins can begin with different health.
-These are the ranges, both ends included:
+These are the ranges as the game code writes them:
 
 | Class | Health | Mana | Strength | Intelligence | Wisdom | Dexterity |
 |---|---|---|---|---|---|---|
@@ -23,6 +23,12 @@ These are the ranges, both ends included:
 | Necromancer | 65–75 | **96–106** | 6–10 | **15–18** | 10–13 | 8–12 |
 | Assassin | 65–75 | 92–102 | 10–13 | 6–10 | 12–15 | **15–18** |
 | Demoness | 65–75 | 90–100 | 11–14 | 9–13 | 11–14 | 9–13 |
+
+The bottom number of each range never comes up. The roll (`stats_compute`) scales a random
+number across one more than the range, caps it at the top and rounds up, so it lands on the
+lowest value only if the random number is exactly zero. The top value is the most likely
+roll, twice as likely as each value between: a Paladin's Strength is 16, 17 or 18, and 18
+half the time.
 
 Each class has one stat at the top of the scale, shown in bold. The Paladin alone starts
 with more health. The Demoness has no peak and no weak spot: every stat sits in the middle.
