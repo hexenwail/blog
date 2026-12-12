@@ -2,39 +2,95 @@
 title: "First-run configuration"
 description: "Resolution, FOV, mouse, and the audio setup that everyone gets stuck on."
 weight: 30
-updated: "2026-08-13"
-verified: "2026-08-13"
+updated: "2026-12-11"
+verified: "2026-12-11"
 ---
+
+Everything here is in the menus. The console commands are given too, for a config file or
+for when a menu is not where you expect it. Open the console with the `~` key.
+
+The cvar names and defaults below are Hexenwail's, checked against its source. Other
+engines share most of them, not all.
 
 ## Audio: read this first
 
-Hexen II's music is MIDI. Modern systems ship no hardware synth, so the game plays in
-silence and every new player concludes it is broken. It is not.
+Hexen II's music is MIDI. A modern computer has no hardware synthesizer, so an engine needs
+a software one plus a *soundfont* (the instrument samples) to play it. Without one the game
+runs in silence, and many new players conclude it is broken. It is not.
 
-1. Get a [General MIDI soundfont](/files/#soundfont).
-2. Point the engine at it.
-3. Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+**In Hexenwail there is nothing to do.** Every release plays the music out of the box:
 
-This is the single most common support question in the Discord, by a wide margin.
+| Release | How the music plays |
+|---|---|
+| Windows ZIP | Windows' own MIDI synth; no soundfont needed |
+| Linux tarball, AppImage | FluidSynth with a bundled soundfont (TimGM6mb) |
+| Flatpak | FluidSynth with a bundled soundfont |
+| Browser | a bundled soundfont |
+
+If the music is silent anyway, check **Options → Sound**: *Music Type* should be MIDI and
+*Music Volume* above zero.
+
+```
+bgmtype midi
+bgmvolume 1
+```
+
+On Linux, to use a better soundfont than the small bundled one, put any General MIDI `.sf2`
+(or compressed `.sf3`) file next to the executable as `soundfont.sf2`, or name it directly.
+(Windows plays MIDI through its own synth, which takes no soundfont.)
+
+```
+snd_soundfont "/path/to/YourFont.sf2"
+```
+
+That takes effect at once, and is remembered. The engine otherwise looks for a soundfont in
+this order: `snd_soundfont`, `soundfont.sf2`/`.sf3` beside the executable, the same in your
+Hexen II folder and its `data1`, then the usual system locations.
+
+**CD audio.** Modern builds cannot play CD audio tracks. If you have rips, name them
+`track02.ogg`, `track03.ogg` and so on and put them in `data1/music/`; MP3, FLAC and WAV work
+too.
 
 ## Video
+
+**Options → Display** has a *Preset* row: pick one and every picture setting follows it.
+*Clean* is a sharp native-resolution look; the others go from lo-fi to everything on. The
+same menu sets *Window Mode*, *Resolution*, *VSync* and the *FPS Limit*, and **Display →
+Rendering** has *Render Scale*.
 
 ```
 vid_width 2560
 vid_height 1440
 vid_fullscreen 1
-r_scale 1
+vid_vsync 1          // 0 off, 1 on, -1 adaptive
+host_maxfps 144      // default 72
+r_scale 1            // render scale; below 1 renders at lower resolution
+```
+
+**Field of view** is under **Options → Game**. The default is 90; the allowed range is 10 to
+170.
+
+```
 fov 100
 ```
 
-Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+**Brightness** is the first row after *Preset* in **Options → Display**.
+
+```
+gamma 1              // lower is brighter
+contrast 1
+```
 
 ## Mouse
 
+Out of the box Hexenwail behaves like the 1997 game: the mouse turns but does not look up and
+down. Turn on **Options → Game → Mouse Look**, which is the setting most players want.
+
 ```
-m_look 1
-sensitivity 4
-m_filter 0
+freelook 1           // mouse look; default 0
+sensitivity 3        // the default; Mouse Speed in Options → Game
+m_filter 0           // turn off mouse smoothing (on by default)
 ```
 
-Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip.
+Raw mouse input is on by default (`m_rawinput 1`), so the operating system's pointer
+acceleration does not apply in game.
