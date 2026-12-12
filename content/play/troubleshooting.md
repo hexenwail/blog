@@ -21,9 +21,10 @@ The engine did not find the game data. It wants a `data1` folder containing `pak
 
 - **You own the game** (Steam, GOG or the CD): copy that installation's `data1` folder to
   the place the message names. See [Get the game](/play/get-the-game/).
-- **You do not**: Raven's free three-level 1997 demo works. Hexenwail ships a helper beside
-  the executable that downloads and verifies it: `get_demo.cmd` on Windows (double-click
-  it), `./get_demo.sh` on Linux.
+- **You do not**: Raven's free three-level 1997 demo works. Hexenwail's downloads carry a
+  helper that fetches and verifies it: `get_demo.cmd` beside `hexenwail.exe` on Windows
+  (double-click it); on Linux, from your Hexen II folder, `./linux-x86_64/get_demo.sh`
+  (the AppImage: `--get-demo`).
 
 ## No music
 
