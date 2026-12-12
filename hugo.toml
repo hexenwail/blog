@@ -95,6 +95,15 @@ uglyURLs = false
 [mediaTypes."text/apache"]
   suffixes = []
 
+# Atom beside RSS, both full content (GitHub #196).
+[mediaTypes."application/atom+xml"]
+  suffixes = ["xml"]
+[outputFormats.Atom]
+  mediaType = "application/atom+xml"
+  baseName = "atom"
+  isPlainText = false
+  rel = "alternate"
+
 [outputFormats.SearchIndex]
   mediaType = "application/json"
   baseName = "search-index"
@@ -112,8 +121,8 @@ uglyURLs = false
   notAlternative = true
 
 [outputs]
-  home = ["html", "rss", "SearchIndex", "Redirects", "Htaccess"]
-  section = ["html", "rss"]
+  home = ["html", "rss", "atom", "SearchIndex", "Redirects", "Htaccess"]
+  section = ["html", "rss", "atom"]
 
 [services.rss]
   limit = -1
