@@ -3,7 +3,6 @@ categories:
     name: Engines
     blurb: >
       Source ports. You need one of these plus your own retail game data.
-      Lorem ipsum dolor sit amet, consectetur adipiscing elit.
   - id: tools
     name: Mapping & modding tools
     blurb: >
@@ -16,179 +15,171 @@ categories:
   - id: patches
     name: Patches & utilities
     blurb: >
-      Small fixes, soundfonts, config bundles. Sed do eiusmod tempor incididunt.
+      Small fixes, soundfonts, config bundles.
 
 entries:
   - id: hexenwail
     category: engines
     name: Hexenwail
-    version: "0.7.9-beta.r9"
+    version: "0.8.0-beta.r35"
     author: bobberb
-    date: "2026-06-02"
-    size: "6.1 MB"
+    date: "2026-11-22"
+    size: "9.3 MB"
     license: GPL-2.0
     essential: true
     desc: >
-      Modern GL 4.3 fork of uHexen2, tracking Ironwail's rendering work. Lorem ipsum dolor
-      sit amet — shader pipeline, render scale, FPS cap, WebAssembly build.
-    sha256: "0000000000000000000000000000000000000000000000000000000000000000"
-    primary: "https://github.com/EXAMPLE/hexenwail/releases/latest"
+      A GL 4.3 / SDL3 modernization of uHexen2 for current PCs and the Steam Deck: render
+      scale, display presets, gamepads, and a browser build. Checksum is for the Windows
+      64-bit zip; the Linux zip, AppImage and Flatpak are on the release page, each listed
+      in its SHA256SUMS.
+    sha256: "5bf2f315293aa46bbdc5ef505f544141cf47b21807ff878b5a92385faaca781a"
+    primary: "https://github.com/hexenwail/hexenwail/releases/download/0.8.0-beta.r35/hexenwail-0.8.0-beta.r35-windows-x86_64.zip"
     mirrors:
-      - {label: "GitHub releases", url: "https://github.com/EXAMPLE/hexenwail/releases"}
-      - {label: "Internet Archive mirror", url: "https://archive.org/details/EXAMPLE"}
-
+      - {label: "GitHub release page", url: "https://github.com/hexenwail/hexenwail/releases/tag/0.8.0-beta.r35"}
   - id: uhexen2
     category: engines
     name: "uHexen2 (Hammer of Thyrion)"
     version: "1.5.9"
     author: "O. Sezer et al."
-    date: "2021-11-14"
-    size: "4.4 MB"
+    date: "2018-06-06"
+    size: "5.1 MB"
     license: GPL-2.0
     essential: true
     desc: >
-      The long-running reference port. Conservative, extremely portable, the base every
-      other fork descends from. Consectetur adipiscing elit.
-    sha256: "1111111111111111111111111111111111111111111111111111111111111111"
-    primary: "https://sourceforge.net/projects/uhexen2/"
+      The long-running reference port: conservative, extremely portable, the base every
+      other fork descends from. 1.5.9 is its last release. Checksum is for the Windows
+      64-bit zip; builds for Win32, Linux, macOS and the Amiga family are in the same
+      release folder.
+    sha256: "938d5e4bc394bd91aafa2e81cea78630bcefd0f00211d59238cf06cbc6c62c2a"
+    primary: "https://downloads.sourceforge.net/project/uhexen2/Hammer%20of%20Thyrion/1.5.9/Win64/hexen2-1.5.9-win64.zip"
     mirrors:
-      - {label: "SourceForge", url: "https://sourceforge.net/projects/uhexen2/"}
-      - {label: "Internet Archive mirror", url: "https://archive.org/details/EXAMPLE"}
-
+      - {label: "SourceForge release folder", url: "https://sourceforge.net/projects/uhexen2/files/Hammer%20of%20Thyrion/1.5.9/"}
   - id: fteqw
     category: engines
     name: FTEQW
-    version: "nightly"
-    author: Spike
-    date: "2026-07-30"
-    size: "12.8 MB"
+    version: "2025-09-27 (c781d13)"
+    author: Spike et al.
+    date: "2025-09-27"
+    size: "5.6 MB"
     license: GPL-2.0
     essential: false
     desc: >
-      Multi-game engine with HexenWorld support and CSQC. The route to modern netplay.
-      Ut enim ad minim veniam, quis nostrud.
-    sha256: "2222222222222222222222222222222222222222222222222222222222222222"
-    primary: "https://fte.triptohell.info/"
+      A multi-game engine that also plays Hexen II and HexenWorld. Its tagged releases are
+      named by date. Checksum is for the Windows 64-bit zip; Win32, Linux and web builds
+      are on the release page, and newer nightlies on the project site.
+    sha256: "7da75f5f6a64ee8f988507bccb0081d58e119947b3132d583273840c19cc3fa9"
+    primary: "https://github.com/fte-team/fteqw/releases/download/2025-09-27/fteqw-win64-c781d13.zip"
     mirrors:
-      - {label: "Upstream nightly", url: "https://fte.triptohell.info/"}
+      - {label: "GitHub release page", url: "https://github.com/fte-team/fteqw/releases/tag/2025-09-27"}
+      - {label: "Project site (nightlies)", url: "https://fte.triptohell.info/"}
 
   - id: trenchbroom
     category: tools
     name: TrenchBroom
-    version: "2026.1"
+    version: "2026.2"
     author: kduske et al.
-    date: "2026-02-11"
-    size: "48 MB"
+    date: "2026-08-21"
+    size: "54.8 MB"
     license: GPL-3.0
     essential: true
     desc: >
       The map editor. Full 3D, forgiving, actively developed, and what almost everyone in
       the community now uses. Needs a Hexen II game config — see the setup tutorial.
-    sha256: "3333333333333333333333333333333333333333333333333333333333333333"
-    primary: "https://trenchbroom.github.io/"
+      Checksum is for the Windows 64-bit zip; Linux and macOS builds are on the release page.
+    sha256: "dd2c5491851275a805110ce465eee3deb45be98e80b00e7b21bb6d250de57fe6"
+    primary: "https://github.com/TrenchBroom/TrenchBroom/releases/download/v2026.2/TrenchBroom-Win64-AMD64-v2026.2-Release.zip"
     mirrors:
-      - {label: "GitHub releases", url: "https://github.com/TrenchBroom/TrenchBroom/releases"}
-
+      - {label: "GitHub release page", url: "https://github.com/TrenchBroom/TrenchBroom/releases/tag/v2026.2"}
+      - {label: "Project site", url: "https://trenchbroom.github.io/"}
   - id: ericw-tools
     category: tools
     name: ericw-tools
-    version: "2.0.0-alpha9"
+    version: "2.0.0-alpha11"
     author: Eric Wasylishen et al.
-    date: "2026-01-20"
-    size: "9.2 MB"
+    date: "2026-06-05"
+    size: "27.5 MB"
     license: GPL-2.0
     essential: true
     desc: >
-      qbsp, vis and light. The compiler chain TrenchBroom drives. Handles defullbrighting
-      and coloured light. Duis aute irure dolor.
-    sha256: "4444444444444444444444444444444444444444444444444444444444444444"
-    primary: "https://github.com/ericwa/ericw-tools/releases"
+      qbsp, vis and light: the compiler chain TrenchBroom drives. The 2.0 series is
+      published as alpha pre-releases; the last stable release is 0.18.1 (2018). Checksum is
+      for the Windows 64-bit zip; Linux and macOS builds are on the release page.
+    sha256: "4e5ea11be2194a1c4acac6d6da9d5b5b9f65324fda2d67efa0731d1fd8e0745f"
+    primary: "https://github.com/ericwa/ericw-tools/releases/download/2.0.0-alpha11/ericw-tools-2.0.0-alpha11-win64.zip"
     mirrors:
-      - {label: "GitHub releases", url: "https://github.com/ericwa/ericw-tools/releases"}
-
+      - {label: "GitHub release page", url: "https://github.com/ericwa/ericw-tools/releases/tag/2.0.0-alpha11"}
   - id: mapsearch
     category: tools
     name: MapSearch
-    version: "1.3"
+    version: "1.5"
     author: Inky
-    date: "2022-08-01"
-    size: "1.1 MB"
+    date: "2026-08-20"
+    size: "30.2 MB"
     license: "author's terms — see readme"
     essential: false
     desc: >
       Command-line query tool for Hexen II and Quake .map files. Finds entity usage patterns
-      that a plain text search cannot express. Hosted by the author; we link, we do not mirror.
-    sha256: "5555555555555555555555555555555555555555555555555555555555555555"
-    primary: "http://earthday.free.fr/Inkys-Hexen-II-Mapping-Corner/MapSearch.html"
+      that a plain text search cannot express. Hosted by the author; we link, we do not
+      mirror. The author publishes no checksum: this one was taken from the author's
+      MapSearch1.5.zip on 2026-12-11.
+    sha256: "5acbe3418ed3c9a78bcc09bb06ec7932e9972dee11012773b18203682dcfdb93"
+    primary: "http://earthday.free.fr/Inkys-Hexen-II-Mapping-Corner/MapSearch-download.html#1.5"
     mirrors:
       - {label: "Author's page (canonical)", url: "http://earthday.free.fr/Inkys-Hexen-II-Mapping-Corner/MapSearch.html"}
 
   - id: quark
     category: tools
     name: QuArK
-    version: "6.6.0 Beta 6"
+    version: "6.6.0 Beta 8 (nightly, 13 Jun 2026)"
     author: The QuArK community
-    date: "2018-05-05"
-    size: "36 MB"
+    date: "2026-06-13"
+    size: "16.7 MB"
     license: GPL-2.0
     essential: false
     desc: >
       Awkward as a map editor, indispensable as everything else — PAK explorer, model viewer
-      with skin editing, texture browser, WAD builder.
-    sha256: "6666666666666666666666666666666666666666666666666666666666666666"
-    primary: "https://sourceforge.net/projects/quark/"
+      with skin editing, texture browser, WAD builder. Development ships as dated nightlies
+      of 6.6.0 Beta 8; checksum is for the 13 Jun 2026 Windows installer.
+    sha256: "de309491cea2c288df8f52e0dce343aa897c30aaa225e425a92329c54285d7c8"
+    primary: "https://downloads.sourceforge.net/project/quark/QuArK/QuArK%206.6.0%20Beta%208/quark-win32-6.6.0Beta8Nightly13Jun2026.exe"
     mirrors:
-      - {label: "SourceForge", url: "https://sourceforge.net/projects/quark/"}
+      - {label: "SourceForge release folder", url: "https://sourceforge.net/projects/quark/files/QuArK/QuArK%206.6.0%20Beta%208/"}
 
-  - id: bsp2mph2
-    category: tools
-    name: Bsp2mph2
-    version: "1.0"
-    author: unknown
-    date: "2003-01-01"
-    size: "112 KB"
-    license: unknown
-    essential: false
-    desc: >
-      BSP decompiler. The output is leaky and every face becomes a brush, but it makes Raven's
-      shipped maps explorable in TrenchBroom, which is worth a great deal. Author's page is
-      long dead — preserved here under the archive policy.
-    sha256: "7777777777777777777777777777777777777777777777777777777777777777"
-    primary: "https://archive.org/details/EXAMPLE"
-    mirrors:
-      - {label: "Internet Archive", url: "https://archive.org/details/EXAMPLE"}
-      - {label: "Wayback capture of the author's page", url: "https://web.archive.org/web/*/EXAMPLE"}
 
   - id: siege
     category: mods
     name: Siege
-    version: "beta 15"
+    version: "as archived from hexenworld.org"
     author: Raven Software
-    date: "1998-11-01"
-    size: "5.8 MB"
+    date: "2025-06-15"
+    size: "136.2 MB"
     license: "Raven Software"
     essential: false
     desc: >
       Team objective mod for HexenWorld — attackers versus defenders, class-asymmetric.
-      Had its own hosted site on hexenworld.com. Excepteur sint occaecat cupidatat.
-    sha256: "8888888888888888888888888888888888888888888888888888888888888888"
-    primary: "https://archive.org/details/h2_hexenworld_dot_org_mods"
+      There is no standalone download: it is the siege/ folder of the archive of 39
+      hexenworld.org mods, saved when that site went down in 2025, and the checksum is for
+      that whole archive (date is the upload). Its hwprogs.dat is neither Raven's 0.14 nor
+      its 0.15 binary, so the build is unidentified.
+    sha256: "41f45325d80d517ec3784f05ad2fc9ade145fab65e43009615e8a805d0bd6005"
+    primary: "https://archive.org/download/h2_hexenworld_dot_org_mods/h2_hexenworld_dot_org_mods.zip"
     mirrors:
       - {label: "archive.org — hexenworld.org mods", url: "https://archive.org/details/h2_hexenworld_dot_org_mods"}
 
   - id: soundfont
     category: patches
-    name: "General MIDI soundfont bundle"
-    version: "1.0"
-    author: various
-    date: "2025-09-19"
-    size: "148 MB"
-    license: "see per-font terms"
+    name: "TimGM6mb General MIDI soundfont"
+    version: "1.3"
+    author: Tim Brechbill
+    date: "2015-06-17"
+    size: "5.6 MB"
+    license: GPL-2.0
     essential: true
     desc: >
-      Hexen II's music is MIDI. Modern systems ship no synth, so the game plays silently and
-      everyone assumes it is broken. This is the single most common support question.
-    sha256: "9999999999999999999999999999999999999999999999999999999999999999"
-    primary: "https://archive.org/details/EXAMPLE"
+      Hexen II's music is MIDI, and modern systems ship no synth, so an engine needs a
+      soundfont or the game plays in silence. TimGM6mb is small and complete; it is the one
+      Hexenwail bundles. Checksum is for Debian's source tarball, which holds TimGM6mb.sf2.
+    sha256: "af8f3a00e416dfb262bcaa904a1c84df04a51b72bbc1313aed012bc754bdf99b"
+    primary: "https://deb.debian.org/debian/pool/main/t/timgm6mb-soundfont/timgm6mb-soundfont_1.3.orig.tar.gz"
     mirrors:
-      - {label: "Internet Archive", url: "https://archive.org/details/EXAMPLE"}
+      - {label: "Debian snapshot (fixed copy)", url: "https://snapshot.debian.org/archive/debian/20240101T000000Z/pool/main/t/timgm6mb-soundfont/timgm6mb-soundfont_1.3.orig.tar.gz"}
