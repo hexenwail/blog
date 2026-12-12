@@ -3,7 +3,6 @@ categories:
     name: Engines
     blurb: >
       Source ports. You need one of these plus your own retail game data.
-      Lorem ipsum dolor sit amet, consectetur adipiscing elit.
   - id: tools
     name: Mapping & modding tools
     blurb: >
@@ -16,7 +15,7 @@ categories:
   - id: patches
     name: Patches & utilities
     blurb: >
-      Small fixes, soundfonts, config bundles. Sed do eiusmod tempor incididunt.
+      Small fixes, soundfonts, config bundles.
 
 entries:
   - id: hexenwail
