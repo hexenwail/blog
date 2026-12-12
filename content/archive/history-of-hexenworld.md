@@ -18,7 +18,7 @@ Maps, Siege, Community, Walkthroughs, Servers, Tech Help and Configuration. Rave
 `.plan` files — Kenn Hoekstra, Jake Simpson, Eric Biessman, Rick Johnson, Marcus Whitlock —
 were syndicated onto the front page.
 
-## 1999–2001: the hosted-site era
+## 1999–2000: the hosted-site era
 
 By 2000 the site hosted around fifty community sub-sites. Mods: Siege, DungeonBreak,
 HexArena, RavenHurst, Rival Kingdoms, HexenWorld CTF, Ghost, Cronos Bots, The Down, The
@@ -27,11 +27,17 @@ Glyphs. Mapping: Mapper's Shrine, The Citadel, The Workshop, HexDev. Reference: 
 Serpent's Tale, Mythos. Plus walkthroughs, skins, a QuickPoll, a featured screenshot, IRC
 and a guestbook.
 
-## 2002: absorption
+## 2001: absorption
 
-Sed ut perspiciatis unde omnis iste natus error. The site was folded into GameSpy's
-PlanetHeretic. The hosted sites became "hosted sites" of a network property, the banner
-farm arrived, and then the network wound down.
+By February 2001, the earliest capture of that year, hexenworld.com's front page was titled
+"PlanetHeretic - A Member of the GameSpy Network", and it stayed so in every capture
+through 2004. From 2005 the address redirected to planetheretic.com, and by 2018 it went
+straight to gamespy.com. The community's front door had become one property of a network,
+and it closed when the network did.
+
+Sources: Wayback captures of the front page from
+[February 2001](https://web.archive.org/web/20010202075400/http://hexenworld.com:80/) and
+[June 2004](https://web.archive.org/web/20040605084842/http://www.hexenworld.com/).
 
 ## 2020s: hexenworld.org
 
