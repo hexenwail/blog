@@ -17,9 +17,18 @@ cd blog
 hugo server        # http://localhost:1313
 ```
 
-Then copy the relevant archetype and open a pull request. You do not need an account on
-our server — a GitHub fork and a pull request is the whole path in. CI builds your branch
-and runs the link checks before anyone reviews it.
+Start a new page with `hugo new`, which fills in the front matter for you:
+
+```sh
+hugo new content news/my-release.md        # a news post
+hugo new content maps/my-map.md            # a map or mod for the database
+hugo new content modding/my-tutorial.md    # a tutorial
+```
+
+Before you open the pull request, run `make check`: it builds the site and checks every
+internal link and data file. You do not need an account on our server — a GitHub fork and a
+pull request is the whole path in. [CONTRIBUTING.md](https://github.com/hexenwail/blog/blob/main/CONTRIBUTING.md)
+has the details.
 
 ## Adding a release to the database
 
@@ -57,8 +66,6 @@ One file in `content/modding/`. Two fields matter beyond the prose:
 One record in `data/entities.yaml`. The page generates itself.
 
 ## Style
-
-Lorem ipsum dolor sit amet, consectetur adipiscing elit:
 
 - Screenshots: 1600×900 or wider, JPEG, under 400 KB.
 - Credit authors by the name they use, and link their own site over ours.
